@@ -11,7 +11,8 @@
 - در صورت تاری دید، سردرد شدید، تهوع، گیجی یا تنگی نفس پس از مصرف، **فوراً** با اورژانس تماس بگیرید.
 
 ## نصب
-[لینک نصب برنامه](https://sina-hakaki.github.io/Taghtir-yar)
+
+[Link](https://sina-hakaki.github.io/Taghtir-yar)
 - **آیفون:** لینک را در Safari باز کنید ← دکمه اشتراک‌گذاری ← Add to Home Screen
 - **اندروید:** لینک را در Chrome باز کنید ← منوی ⋮ ← Install app یا Add to Home screen
 
@@ -51,3 +52,7 @@
 
 ---
 © همه حقوق محفوظ است.
+
+
+
+
