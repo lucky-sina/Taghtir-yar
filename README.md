@@ -12,7 +12,7 @@
 
 ## نصب
 
-[Link](https://sina-hakaki.github.io/Taghtir-yar)
+[«لینک نصب برنامه»](https://sina-hakaki.github.io/Taghtir-yar)
 - **آیفون:** لینک را در Safari باز کنید ← دکمه اشتراک‌گذاری ← Add to Home Screen
 - **اندروید:** لینک را در Chrome باز کنید ← منوی ⋮ ← Install app یا Add to Home screen
 
